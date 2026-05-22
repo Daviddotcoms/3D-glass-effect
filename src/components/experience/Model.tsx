@@ -28,11 +28,7 @@ const Model = () => {
 
   return (
     <group scale={viewport.width / 10}>
-      <Text
-        fontSize={1.9}
-        position={[0, 0, -1]}
-        font="fonts\Round-8\ROUND 8-FOUR\Desktop\ROUND8-FOUR.otf"
-      >
+      <Text fontSize={1.9} position={[0, 0, -1]} font="fonts/ROUND8-FOUR.otf">
         3D Glass Effect
       </Text>
       <mesh ref={mesh}>
